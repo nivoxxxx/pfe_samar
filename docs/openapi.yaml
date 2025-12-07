@@ -1,0 +1,224 @@
+openapi: 3.0.0
+info:
+  title: SAMAR Platform API
+  version: 0.1.0
+  description: API documentation for Vermeg pre-sales platform
+
+servers:
+  - url: http://localhost:5000
+    description: Local development
+
+paths:
+  /v1/auth/login:
+    post:
+      summary: Login with email and password
+      description: Authenticate user and receive OTP ID
+      tags:
+        - Auth
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+                - recaptchaToken
+              properties:
+                email:
+                  type: string
+                  format: email
+                  example: user@example.com
+                password:
+                  type: string
+                  example: password123
+                recaptchaToken:
+                  type: string
+                  example: recaptcha-token-here
+      responses:
+        '200':
+          description: Login successful, OTP sent
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  otpId:
+                    type: string
+                  maskedContact:
+                    type: string
+                  message:
+                    type: string
+        '400':
+          description: Validation error
+        '401':
+          description: Invalid credentials
+        '429':
+          description: Rate limit exceeded
+
+  /v1/auth/verify-otp:
+    post:
+      summary: Verify OTP and receive JWT
+      tags:
+        - Auth
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - otp
+                - otpId
+              properties:
+                email:
+                  type: string
+                  format: email
+                otp:
+                  type: string
+                  pattern: '^\d{6}$'
+                otpId:
+                  type: string
+      responses:
+        '200':
+          description: OTP verified, JWT issued
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  token:
+                    type: string
+                  user:
+                    type: object
+                    properties:
+                      email:
+                        type: string
+                      roles:
+                        type: array
+                        items:
+                          type: string
+        '401':
+          description: Invalid or expired OTP
+
+  /v1/users/me:
+    get:
+      summary: Get current user profile
+      tags:
+        - Users
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: User profile
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  user:
+                    type: object
+                    properties:
+                      email:
+                        type: string
+                      roles:
+                        type: array
+                        items:
+                          type: string
+                      name:
+                        type: string
+                      createdAt:
+                        type: string
+                        format: date-time
+
+  /v1/leads:
+    get:
+      summary: Get all leads
+      tags:
+        - Leads
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: page
+          in: query
+          schema:
+            type: integer
+            default: 1
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 10
+      responses:
+        '200':
+          description: List of leads
+    post:
+      summary: Create a new lead
+      tags:
+        - Leads
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                email:
+                  type: string
+                  format: email
+                company:
+                  type: string
+
+  /v1/vms:
+    get:
+      summary: Get all VMs
+      tags:
+        - VMs
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: List of VMs
+    post:
+      summary: Create a new VM
+      tags:
+        - VMs
+      security:
+        - bearerAuth: []
+
+  /v1/vms/{id}/start:
+    post:
+      summary: Start a VM
+      tags:
+        - VMs
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: VM started
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+

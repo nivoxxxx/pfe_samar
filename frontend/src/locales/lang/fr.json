@@ -1,0 +1,165 @@
+{
+    "nav": {
+        "dashboard": {
+            "dashboard": "Tableau de bord",
+            "ecommerce": "E-commerce",
+            "analytic": "Analytique",
+            "project": "Projet",
+            "marketing": "Marketing"
+        },
+        "concepts": "Concepts",
+        "customers": "Clients",
+        "conceptsAi": {
+            "ai": "IA",
+            "chat": "Chat",
+            "image": "Image"
+        },
+        "conceptsCustomers": {
+            "customers": "Client",
+            "customerList": "Liste",
+            "customerEdit": "Modifier",
+            "customerCreate": "Créer",
+            "customerDetails": "Détails"
+        },
+        "conceptsProducts": {
+            "scrumBoard": "Tableau Scrum",
+            "products": "Produits",
+            "productList": "Liste",
+            "productEdit": "Modifier",
+            "productCreate": "Créer"
+        },
+        "conceptsProjects": {
+            "projects": "Projets",
+            "projectList": "Liste",
+            "projectDetails": "Détails",
+            "projectTasks": "Tâches",
+            "projectIssue": "Problème"
+        },
+        "conceptsOrders": {
+            "orders": "Commandes",
+            "orderList": "Liste",
+            "orderEdit": "Modifier",
+            "orderDetails": "Détails",
+            "orderCreate": "Créer"
+        },
+        "conceptsAccount": {
+            "account": "Compte",
+            "settings": "Paramètres",
+            "activityLog": "Journal d'activité",
+            "pricing": "Tarification",
+            "rolesPermissions": "Rôles et permissions"
+        },
+        "conceptsHelpCenter": {
+            "helpCenter": "Centre d'aide",
+            "supportHub": "Hub de support",
+            "article": "Article",
+            "editArticle": "Modifier l'article",
+            "manageArticle": "Gérer l'article",
+            "faq": "FAQ"
+        },
+        "calendar": "Calendrier",
+        "fileManager": "Gestionnaire de fichiers",
+        "mail": "Courrier",
+        "chat": "Chat",
+        "uiComponents": "Composants UI",
+        "uiComponentsCommon": {
+            "common": "Commun",
+            "grid": "Grille",
+            "button": "Bouton",
+            "typography": "Typographie",
+            "icons": "Icônes"
+        },
+        "uiComponentsFeedback": {
+            "feedback": "Retour",
+            "alert": "Alerte",
+            "dialog": "Dialogue",
+            "drawer": "Tiroir",
+            "progress": "Progression",
+            "skeleton": "Squelette",
+            "spinner": "Indicateur",
+            "toast": "Notification"
+        },
+        "uiComponentsDataDisplay": {
+            "dataDisplay": "Affichage des données",
+            "avatar": "Avatar",
+            "badge": "Badge",
+            "calendar": "Calendrier",
+            "cards": "Cartes",
+            "table": "Tableau",
+            "tag": "Étiquette",
+            "timeline": "Chronologie",
+            "tooltip": "Info-bulle"
+        },
+        "uiComponentsForms": {
+            "forms": "Formulaires",
+            "checkbox": "Case à cocher",
+            "datePicker": "Sélecteur de date",
+            "formControl": "Contrôle de formulaire",
+            "input": "Saisie",
+            "inputGroup": "Groupe de saisie",
+            "radio": "Radio",
+            "segment": "Segment",
+            "select": "Sélection",
+            "slider": "Curseur",
+            "switcher": "Interrupteur",
+            "timeInput": "Saisie d'heure",
+            "upload": "Téléchargement"
+        },
+        "uiComponentsNavigation": {
+            "navigation": "Navigation",
+            "dropdown": "Menu déroulant",
+            "menu": "Menu",
+            "pagination": "Pagination",
+            "steps": "Étapes",
+            "tabs": "Onglets"
+        },
+        "uiComponentsGraph": {
+            "graph": "Graphique",
+            "charts": "Graphiques",
+            "maps": "Cartes"
+        },
+        "pages": {
+            "pages": "Pages",
+            "welcome": "Bienvenue",
+            "accessDenied": "Accès refusé"
+        },
+        "authentication": {
+            "authentication": "Authentification",
+            "signIn": "Se connecter",
+            "signInSimple": "Simple",
+            "signInSide": "Latéral",
+            "signInSplit": "Divisé",
+            "signUp": "S'inscrire",
+            "signUpSimple": "Simple",
+            "signUpSide": "Latéral",
+            "signUpSplit": "Divisé",
+            "forgotPassword": "Mot de passe oublié",
+            "forgotPasswordSimple": "Simple",
+            "forgotPasswordSide": "Latéral",
+            "forgotPasswordSplit": "Divisé",
+            "resetPassword": "Réinitialiser le mot de passe",
+            "resetPasswordSimple": "Simple",
+            "resetPasswordSide": "Latéral",
+            "resetPasswordSplit": "Divisé",
+            "otpVerification": "Vérification OTP",
+            "otpVerificationSimple": "Simple",
+            "otpVerificationSide": "Latéral",
+            "otpVerificationSplit": "Divisé"
+        },
+        "others": {
+            "others": "Autres",
+            "accessDenied": "Accès refusé",
+            "accessDeniedDesc": "Page d'accès refusé",
+            "landing": "Page d'accueil",
+            "landingDesc": "Page d'accueil"
+        },
+        "guide": {
+            "guide": "Guide",
+            "documentation": "Documentation",
+            "sharedComponentDoc": "Composant partagé",
+            "utilsDoc": "Utilitaires",
+            "changeLog": "Journal des modifications"
+        }
+    }
+}
+

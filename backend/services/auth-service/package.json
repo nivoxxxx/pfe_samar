@@ -1,0 +1,27 @@
+{
+  "name": "@samar/auth-service",
+  "version": "0.1.0",
+  "description": "Authentication service - login, OTP, JWT",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "lint": "eslint src",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "ioredis": "^5.3.2",
+    "ioredis-mock": "^8.13.1",
+    "mongodb": "^6.3.0",
+    "mongodb-memory-server": "^9.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "eslint": "^8.57.0"
+  }
+}
+

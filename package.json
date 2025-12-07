@@ -1,0 +1,38 @@
+{
+  "name": "samar-platform",
+  "version": "0.1.0",
+  "description": "Vermeg pre-sales team web platform - initial scaffold",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start:all": "node scripts/run-all.js",
+    "stop:all": "node scripts/stop-all.js",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm run install:all",
+    "seed:admin": "node scripts/seed-admin.js",
+    "reset:admin": "node scripts/reset-admin-password.js",
+    "list:users": "node scripts/list-users.js",
+    "generate:hash": "node scripts/generate-password-hash.js",
+    "lint": "npm run lint --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "workspaces": [
+    "backend/services/*",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "microservices",
+    "pre-sales",
+    "platform"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^17.2.3",
+    "mongodb": "^6.3.0",
+    "mongodb-memory-server": "^10.1.0"
+  }
+}
